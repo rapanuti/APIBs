@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apibs-bcv"
+version = "0.1.0"
+description = "API y cliente Python para consultar la referencia USD/VES del BCV"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+
+[project.scripts]
+apibs-bcv = "bcv_api.server:main"
+
+[tool.setuptools.packages.find]
+include = ["bcv_api*"]
